@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #22254b;
+    font-family: 'Poppins', sans-serif;
+}
+
+.container {
+    width: 1000px;
+    max-width: 95%;
+    margin: 0 auto;
+}
+
+.header-inner {
+    background-color: #373b69;
+    padding: 30px;
+}
+
+.rel {
+    position: relative;
+}
+
+.row2 {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.btns {
+    padding: 8px 18px;
+    outline: none;
+    border-radius: 6px;
+    border: none;
+    background-color: #22254b;
+    color: orange;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.btns:hover {
+    background-color: orange;
+    color: #22254b;
+}
+
+.fl {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.fl input {
+    padding: 8px 15px;
+    border-radius: 5px;
+    outline: none;
+    border: 1px solid #22254b;
+    background-color: #22254b;
+    color: #fba60c;
+    font-size: 13px;
+}
+
+input::placeholder {
+    color: #fba60c;
+    opacity: 0.5;
+}
+
+.append {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding-bottom: 20px;
+}
+
+.movie {
+    position: relative;
+    width: 230px;
+    height: 350px;
+    margin-top: 20px;
+    border-radius: 5px;
+    box-shadow: 0.2px 4px 5px rgb(0 0 0 / 10%);
+    background-color: #373b69;
+    overflow: hidden;
+}
+
+.movie img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.movie-info {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    min-height: 75px;
+    display: flex;
+    align-items: flex-end;
+    padding: 12px;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.9));
+    color: #eee;
+}
+
+.movie-info h3 {
+    font-size: 15px;
+    font-weight: 600;
+    max-width: 75%;
+}
+
+.rating {
+    position: absolute;
+    right: 10px;
+    bottom: 45px;
+    background-color: #22254b;
+    color: orange;
+    padding: 5px 8px;
+    border-radius: 3px;
+    font-weight: bold;
+}
+
+.date {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    background-color: #22254b;
+    padding: 5px 8px;
+    border-radius: 3px;
+    color: orange;
+    font-size: 13px;
+}
+
+.pn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 178px;
+    margin: 40px auto;
+}
+
+.prev,
+.next {
+    padding: 8px 18px;
+    outline: none;
+    border-radius: 6px;
+    border: none;
+    background-color: #373b69;
+    color: orange;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.prev:disabled,
+.next:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.title {
+    color: orange;
+    font-size: 18px;
+}
