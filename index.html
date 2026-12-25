@@ -1,28 +1,25 @@
 <!DOCTYPE html>
 <html lang="uz">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Top Kinolar — Eng yaxshi va mashhur filmlar</title>
+    <title>Top Kinolar - Eng yaxshi va mashhur kinolar</title>
 
-    <meta name="description" content="Eng yaxshi kinolar va mashhur filmlar ro'yxati. Top kinolar, ommabop filmlar, yangi kinolar va ularning reytinglarini kashf eting.">
-
-    <meta name="keywords" content="top kinolar, eng yaxshi kinolar, mashhur filmlar, yangi kinolar, top movies">
-
-    <meta name="author" content="Top Kinolar">
+    <meta name="description" content="Top kinolar ro'yxati. Eng yaxshi, mashhur va ommabop filmlarni reytingi, chiqarilgan yili va nomi bo'yicha kashf eting.">
 
     <meta name="robots" content="index, follow">
 
     <link rel="canonical" href="https://kino-kichik-loyiha.netlify.app/">
 
-    <meta property="og:title" content="Top Kinolar — Eng yaxshi filmlar">
-    <meta property="og:description" content="Mashhur va eng yaxshi kinolar ro'yxatini ko'ring.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://kino-kichik-loyiha.netlify.app/">
+    <meta property="og:title" content="Top Kinolar - Eng yaxshi filmlar">
+    <meta property="og:description" content="Eng yaxshi va mashhur kinolar ro'yxati.">
 
     <link rel="stylesheet" href="./main.css">
 </head>
+
+
 
 <body>
 
@@ -30,7 +27,14 @@
         <div class="header-inner">
             <div class="container rel">
 
-                <h1>Eng yaxshi va mashhur kinolar</h1>
+                <h1>Top Kinolar - Eng yaxshi va mashhur filmlar</h1>
+
+                <p>
+                    Bu saytda eng yaxshi va mashhur kinolar
+                    ro'yxatini ko'rishingiz mumkin. Filmlarni
+                    reytingi, chiqarilgan yili va nomi bo'yicha
+                    qidirishingiz mumkin.
+                </p>
 
                 <div class="row2">
                     <button value="top_rated" class="btns">Top movies</button>
@@ -39,36 +43,66 @@
                 </div>
 
                 <div class="fl">
+
                     <div class="row1">
-                        <input type="text" placeholder="Search" id="search">
+                        <input
+                            type="text"
+                            placeholder="Search"
+                            id="search"
+                            aria-label="Kino nomini qidirish"
+                        >
                     </div>
 
                     <div class="row1">
-                        <input type="number" placeholder="Min year" id="min">
-                        <input type="number" placeholder="Max year" id="max">
+                        <input
+                            type="number"
+                            placeholder="Min year"
+                            id="min"
+                            aria-label="Eng kichik chiqarilgan yil"
+                        >
+
+                        <input
+                            type="number"
+                            placeholder="Max year"
+                            id="max"
+                            aria-label="Eng katta chiqarilgan yil"
+                        >
                     </div>
 
                     <div class="row1">
-                        <input type="number" placeholder="Score" id="score">
+                        <input
+                            type="number"
+                            placeholder="Score"
+                            id="score"
+                            aria-label="Minimal kino reytingi"
+                        >
                     </div>
+
                 </div>
 
             </div>
         </div>
 
-        <div class="container">
+        <main class="container">
 
-            <div class="append"></div>
+            <section>
+                <h2>Eng mashhur kinolar ro'yxati</h2>
+
+                <div class="append"></div>
+            </section>
 
             <div class="pn">
                 <button class="prev">Prev</button>
+
                 <span class="title">1</span>
+
                 <button class="next">Next</button>
             </div>
 
-        </div>
+        </main>
     </div>
 
     <script src="./index.js"></script>
+
 </body>
 </html>
