@@ -1,3 +1,4 @@
+
 let API_KEY = 'dcea1fd7b3e65d34387ad6de7ef9cc5e';
 
 let urlTop = `https://api.themoviedb.org/3/movie/top_rated?api_key=${API_KEY}`;
@@ -21,8 +22,8 @@ const min = document.querySelector("#min");
 const max = document.querySelector("#max");
 const score = document.querySelector("#score");
 
-let category = "top_rated";
-let page = 1;
+let category = localStorage.getItem("category") || "top_rated";
+let page = Number(localStorage.getItem("page")) || 1;
 
 let movies = [];
 let filteredMovies = [];
@@ -112,6 +113,7 @@ function renderMovies() {
 function filterMovies() {
     if (page !== 1) {
         page = 1;
+        localStorage.setItem("page", page);
         getMovies();
     } else {
         renderMovies();
@@ -121,6 +123,9 @@ function filterMovies() {
 next.addEventListener("click", () => {
     if (page < totalPages) {
         page++;
+
+        localStorage.setItem("page", page);
+
         getMovies();
     }
 });
@@ -128,6 +133,9 @@ next.addEventListener("click", () => {
 prev.addEventListener("click", () => {
     if (page > 1) {
         page--;
+
+        localStorage.setItem("page", page);
+
         getMovies();
     }
 });
@@ -141,6 +149,9 @@ buttons.forEach(button => {
     button.addEventListener("click", () => {
         category = button.value;
         page = 1;
+
+        localStorage.setItem("category", category);
+        localStorage.setItem("page", page);
 
         getMovies();
     });
